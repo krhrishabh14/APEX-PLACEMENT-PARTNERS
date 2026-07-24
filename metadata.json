@@ -1,0 +1,6 @@
+{
+  "name": "Apex Placement Partners",
+  "description": "Train tier 2/3/4 tech talent to reach tier 1 standards with interactive roadmaps, curated courses, real-time job alerts, and an AI-powered ATS resume optimizer and career coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
