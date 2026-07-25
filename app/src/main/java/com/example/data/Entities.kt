@@ -28,7 +28,9 @@ data class BookmarkedJob(
     val atsScore: Int,
     val salary: String,
     val tags: String, // Comma-separated tags
-    val isBookmarked: Boolean = true
+    val isBookmarked: Boolean = true,
+    val sector: String = "PVT", // "GOVT" or "PVT"
+    val education: String = "DEGREE ( BACHELORS )" // "10TH", "ITI", "12TH", "DIPLOMA", "DEGREE ( BACHELORS )", "MASTERS", "POST GRADUATE"
 )
 
 @Entity(tableName = "saved_feedback")
