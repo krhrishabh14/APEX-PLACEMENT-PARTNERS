@@ -1,0 +1,6 @@
+{
+  "name": "Apex Placement Partners",
+  "description": "Executive professional networking & placement platform with enterprise job board integration and confidential privacy controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
