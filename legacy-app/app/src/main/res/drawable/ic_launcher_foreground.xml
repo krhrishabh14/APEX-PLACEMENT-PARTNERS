@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group>
+        <!-- Left Peak Outer Flank -->
+        <path
+            android:pathData="M 16,80 L 29,52 L 38,62 L 23,84 Z"
+            android:fillColor="#D89A20" />
+
+        <!-- Left Peak Main Face -->
+        <path
+            android:pathData="M 29,52 L 53,24 L 38,62 Z"
+            android:fillColor="#EBB53A" />
+
+        <!-- Main Peak Left Slope (Bright Gold) -->
+        <path
+            android:pathData="M 53,24 L 51,60 L 23,84 Z"
+            android:fillColor="#FCDA6B" />
+
+        <!-- Main Peak Center Ridge / Right Slope (Deeper Gold Shadow) -->
+        <path
+            android:pathData="M 53,24 L 92,82 L 51,60 Z"
+            android:fillColor="#C88512" />
+
+        <!-- Lower Geometric Diamond Facet -->
+        <path
+            android:pathData="M 48,72 L 60,55 L 77,79 L 58,82 Z"
+            android:fillColor="#F8CB50" />
+
+        <!-- Right Peak Ridge -->
+        <path
+            android:pathData="M 60,55 L 83,51 L 77,79 Z"
+            android:fillColor="#D99B26" />
+
+        <!-- Right Peak Outer Wing -->
+        <path
+            android:pathData="M 83,51 L 96,80 L 92,82 Z"
+            android:fillColor="#A2680A" />
+    </group>
+</vector>
