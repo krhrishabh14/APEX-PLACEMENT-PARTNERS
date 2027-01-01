@@ -8,6 +8,18 @@ A unified monorepo housing the **web platform** and **mobile applications** for 
 
 ---
 
+## Download for Android
+
+**[Download apex-placement-partners.apk](https://github.com/krhrishabh14/APEX-PLACEMENT-PARTNERS/releases/latest/download/apex-placement-partners.apk)** (Android 7.0 or newer)
+
+1. Open the link on your phone and download the file.
+2. Tap the downloaded file. If Android asks, allow your browser to install apps.
+3. Tap **Install**, then open **Apex Placement Partners**.
+
+This is a debug build for testing. It is built from `app-v2/`. Each build is signed with a new key, so to update you must uninstall the old app first, which also deletes the data saved in it.
+
+---
+
 ## Repository Structure
 
 This monorepo consolidates the previously separate web and mobile repositories while preserving their full Git commit histories:
