@@ -4,7 +4,7 @@
 
 A unified monorepo housing the **web platform** and **mobile applications** for **APEX Placement Partners** — a career-readiness and education reform ecosystem empowering students from Class 10, Class 12, ITI, Diploma, Bachelor's, and Master's programs with structured career guidance, training, and placement support.
 
-**Live Site:** [apex-placement-partners.vercel.app](https://apex-placement-partners.vercel.app) · [apexplacementpartners.online](https://apexplacementpartners.online)
+**Live Site:** [apex-placement-partners.vercel.app](https://apex-placement-partners.vercel.app)
 
 ---
 
@@ -14,7 +14,7 @@ This monorepo consolidates the previously separate web and mobile repositories w
 
 ```text
 APEX-PLACEMENT-PARTNERS/
-├── web/           # JavaScript web application / landing page (formerly apexplacementpartners)
+├── web/           # Web application / landing page (formerly apexplacementpartners)
 ├── app-v2/        # Latest Kotlin full-stack mobile app (formerly APEX-PLACEMENT-PARTNERS-APP)
 ├── legacy-app/    # Initial Kotlin mobile app version (original APEX-PLACEMENT-PARTNERS)
 └── README.md
@@ -66,16 +66,16 @@ APEX brings every stage of career preparation together under one platform:
 
 ---
 
-## Deployment Note
+## Deployment
 
-If deploying the web app via **Vercel** or **Netlify** from this monorepo, set the project's **Root Directory** to `web/`.
+The site in `web/` is deployed to Vercel, and every push to `main` updates it. If you set up your own deployment, use `web` as the **Root Directory**.
 
 ## Author
 
 **Hrishabh Kumar**
 
 * **GitHub:** [@krhrishabh14](https://github.com/krhrishabh14)
-* **LinkedIn:** linkedin.com/in/hrishabh-kumar-01b941282
+* **LinkedIn:** [linkedin.com/in/hrishabh-kumar-01b941282](https://www.linkedin.com/in/hrishabh-kumar-01b941282)
 
 ## License
 
