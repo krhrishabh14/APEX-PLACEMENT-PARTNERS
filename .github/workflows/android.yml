@@ -1,0 +1,51 @@
+name: Android APK
+
+on:
+  push:
+    branches: [main]
+    paths: ["app-v2/**", ".github/workflows/android.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "9.3.1"
+      # The project signs debug builds with this key, which is not stored in Git.
+      - run: >
+          keytool -genkeypair -keystore app-v2/debug.keystore -storepass android -keypass android
+          -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug"
+      - run: gradle -p app-v2 :app:assembleDebug --no-daemon
+      - run: cp app-v2/app/build/outputs/apk/debug/app-debug.apk apex-placement-partners.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apex-placement-partners-apk
+          path: apex-placement-partners.apk
+
+  release:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: apex-placement-partners-apk
+      - run: >
+          gh release create "android-$GITHUB_RUN_NUMBER" apex-placement-partners.apk
+          --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest
+          --title "Apex Placement Partners for Android (build $GITHUB_RUN_NUMBER)"
+          --notes "Debug build for testing. Android 7.0 or newer."
+        env:
+          GH_TOKEN: ${{ github.token }}
