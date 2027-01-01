@@ -45,7 +45,7 @@ font-weight:500;
 }
 
 .hero{
-height:100vh;
+min-height:100vh;
 background:linear-gradient(
 135deg,
 #082b5b,
