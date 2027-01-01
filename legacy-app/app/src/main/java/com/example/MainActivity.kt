@@ -286,7 +286,7 @@ fun ApexHeader(
             ) {
                 Image(
                     painter = painterResource(id = R.drawable.ic_apex_logo),
-                    contentDescription = "Apex Placement Partners Gold Logo",
+                    contentDescription = "Apex Placement Partners logo",
                     modifier = Modifier.size(36.dp)
                 )
             }
@@ -513,7 +513,7 @@ fun AuthScreen(
                         ) {
                             Image(
                                 painter = painterResource(id = R.drawable.ic_apex_logo),
-                                contentDescription = "Apex Gold Logo",
+                                contentDescription = "Apex Placement Partners logo",
                                 modifier = Modifier.size(56.dp)
                             )
                         }
@@ -4026,7 +4026,7 @@ fun SplashScreenOverlay(
                 )
                 .padding(32.dp)
         ) {
-            // Gold Mountain Peak Logo Container
+            // Logo container
             Box(
                 modifier = Modifier
                     .size(150.dp)
@@ -4049,7 +4049,7 @@ fun SplashScreenOverlay(
             ) {
                 Image(
                     painter = painterResource(id = R.drawable.ic_apex_logo),
-                    contentDescription = "Apex Placement Partners Gold Logo",
+                    contentDescription = "Apex Placement Partners logo",
                     modifier = Modifier.size(118.dp)
                 )
             }

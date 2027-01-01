@@ -1,93 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:aapt="http://schemas.android.com/aapt"
-    android:width="500dp"
-    android:height="500dp"
-    android:viewportWidth="500"
-    android:viewportHeight="500">
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
 
-    <!-- Left Mountain Peak -->
-    <path
-        android:pathData="M 90,305 L 157,211 L 187,242 L 135,305 Z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:startX="90"
-                android:startY="305"
-                android:endX="187"
-                android:endY="211"
-                android:type="linear">
-                <item android:offset="0.0" android:color="#FFB37700"/>
-                <item android:offset="0.5" android:color="#FFE5AD2B"/>
-                <item android:offset="1.0" android:color="#FFFCE88B"/>
-            </gradient>
-        </aapt:attr>
-    </path>
-
-    <!-- Main Central Mountain (Left Highlight Side) -->
-    <path
-        android:pathData="M 135,305 L 250,131 L 248,221 L 180,268 Z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:startX="135"
-                android:startY="305"
-                android:endX="250"
-                android:endY="131"
-                android:type="linear">
-                <item android:offset="0.0" android:color="#FFBF840A"/>
-                <item android:offset="0.6" android:color="#FFF2C641"/>
-                <item android:offset="1.0" android:color="#FFFDF2A6"/>
-            </gradient>
-        </aapt:attr>
-    </path>
-
-    <!-- Main Peak Crest & Right Slope Segment -->
-    <path
-        android:pathData="M 250,131 L 253,212 L 308,258 L 348,209 L 318,175 Z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:startX="250"
-                android:startY="131"
-                android:endX="348"
-                android:endY="258"
-                android:type="linear">
-                <item android:offset="0.0" android:color="#FFFDF2A6"/>
-                <item android:offset="0.5" android:color="#FFE0A21B"/>
-                <item android:offset="1.0" android:color="#FFA06400"/>
-            </gradient>
-        </aapt:attr>
-    </path>
-
-    <!-- Center Shadow Face -->
-    <path
-        android:pathData="M 211,268 L 268,213 L 343,302 L 256,302 Z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:startX="211"
-                android:startY="302"
-                android:endX="343"
-                android:endY="213"
-                android:type="linear">
-                <item android:offset="0.0" android:color="#FFA66900"/>
-                <item android:offset="0.5" android:color="#FFD69819"/>
-                <item android:offset="1.0" android:color="#FFF2C641"/>
-            </gradient>
-        </aapt:attr>
-    </path>
-
-    <!-- Right Ridge & Outer Peak -->
-    <path
-        android:pathData="M 348,209 L 328,263 L 410,305 L 349,235 L 348,209 Z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:startX="328"
-                android:startY="305"
-                android:endX="410"
-                android:endY="209"
-                android:type="linear">
-                <item android:offset="0.0" android:color="#FF8C5500"/>
-                <item android:offset="0.5" android:color="#FFCB8D10"/>
-                <item android:offset="1.0" android:color="#FFF7DC73"/>
-            </gradient>
-        </aapt:attr>
-    </path>
-
+    <!-- Apex Placement Partners mark, for light backgrounds -->
+    <group
+        android:scaleX="0.40522"
+        android:scaleY="0.40522"
+        android:translateX="5.476"
+        android:translateY="1.572">
+        <path
+            android:fillColor="#000000"
+            android:fillType="evenOdd"
+            android:pathData="M96 26H124L54 194H24ZM114 69.2 128.06 35.46 196 194H166Z" />
+        <path
+            android:fillColor="#0A7EA4"
+            android:fillType="evenOdd"
+            android:pathData="M72 168 91.21 122H128.79L148 168H132.95C132.19 151.81 122.2 139 110 139C97.8 139 87.81 151.81 87.05 168Z" />
+    </group>
 </vector>
