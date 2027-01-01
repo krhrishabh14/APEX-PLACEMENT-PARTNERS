@@ -1,23 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Golden Apex Mountain Peak Path -->
-    <path
-        android:fillColor="#C5A059"
-        android:pathData="M54,26 L76,64 L65,64 L54,44 L43,64 L32,64 Z" />
-    <path
-        android:fillColor="#E6C27A"
-        android:pathData="M54,26 L76,64 L69,64 L54,37 Z" />
-    <path
-        android:fillColor="#967332"
-        android:pathData="M54,26 L32,64 L39,64 L54,37 Z" />
-    <!-- Secondary Apex Peak Accents -->
-    <path
-        android:fillColor="#D4AF37"
-        android:pathData="M32,64 L42,46 L48,56 L42,64 Z" />
-    <path
-        android:fillColor="#D4AF37"
-        android:pathData="M76,64 L66,46 L60,56 L66,64 Z" />
+
+    <!-- Logo mark, kept inside the 66dp safe zone -->
+    <group
+        android:scaleX="0.25547"
+        android:scaleY="0.25547"
+        android:translateX="25.931"
+        android:translateY="23.469">
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M96 26H124L54 194H24ZM114 69.2 128.06 35.46 196 194H166Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M72 168 91.21 122H128.79L148 168H132.95C132.19 151.81 122.2 139 110 139C97.8 139 87.81 151.81 87.05 168Z" />
+    </group>
 </vector>

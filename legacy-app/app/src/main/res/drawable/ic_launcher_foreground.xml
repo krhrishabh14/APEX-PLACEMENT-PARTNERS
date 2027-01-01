@@ -5,40 +5,19 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <group>
-        <!-- Left Peak Outer Flank -->
+    <!-- Logo mark, kept inside the 66dp safe zone -->
+    <group
+        android:scaleX="0.25547"
+        android:scaleY="0.25547"
+        android:translateX="25.931"
+        android:translateY="23.469">
         <path
-            android:pathData="M 16,80 L 29,52 L 38,62 L 23,84 Z"
-            android:fillColor="#D89A20" />
-
-        <!-- Left Peak Main Face -->
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M96 26H124L54 194H24ZM114 69.2 128.06 35.46 196 194H166Z" />
         <path
-            android:pathData="M 29,52 L 53,24 L 38,62 Z"
-            android:fillColor="#EBB53A" />
-
-        <!-- Main Peak Left Slope (Bright Gold) -->
-        <path
-            android:pathData="M 53,24 L 51,60 L 23,84 Z"
-            android:fillColor="#FCDA6B" />
-
-        <!-- Main Peak Center Ridge / Right Slope (Deeper Gold Shadow) -->
-        <path
-            android:pathData="M 53,24 L 92,82 L 51,60 Z"
-            android:fillColor="#C88512" />
-
-        <!-- Lower Geometric Diamond Facet -->
-        <path
-            android:pathData="M 48,72 L 60,55 L 77,79 L 58,82 Z"
-            android:fillColor="#F8CB50" />
-
-        <!-- Right Peak Ridge -->
-        <path
-            android:pathData="M 60,55 L 83,51 L 77,79 Z"
-            android:fillColor="#D99B26" />
-
-        <!-- Right Peak Outer Wing -->
-        <path
-            android:pathData="M 83,51 L 96,80 L 92,82 Z"
-            android:fillColor="#A2680A" />
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M72 168 91.21 122H128.79L148 168H132.95C132.19 151.81 122.2 139 110 139C97.8 139 87.81 151.81 87.05 168Z" />
     </group>
 </vector>

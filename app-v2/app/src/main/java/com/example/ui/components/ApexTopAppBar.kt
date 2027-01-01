@@ -15,9 +15,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.R
 import com.example.ui.theme.ApexGoldPrimary
 import com.example.ui.theme.ApexNavyPrimary
 import com.example.ui.theme.ApexVerifiedGreen
@@ -60,11 +62,11 @@ fun ApexTopAppBar(
                             .background(ApexNavyPrimary),
                         contentAlignment = Alignment.Center
                     ) {
-                        Text(
-                            text = "AP",
-                            color = Color.White,
-                            fontWeight = FontWeight.Bold,
-                            fontSize = 14.sp
+                        Icon(
+                            painter = painterResource(id = R.drawable.ic_apex_logo),
+                            contentDescription = "Apex Placement logo",
+                            tint = Color.White,
+                            modifier = Modifier.size(22.dp)
                         )
                     }
                     Spacer(modifier = Modifier.width(10.dp))
